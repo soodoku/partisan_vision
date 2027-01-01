@@ -44,11 +44,11 @@ The OSF registration is dated November 2021, after CCES fieldwork in 2020; the p
 
 ## 🔗 Adjacent Repositories
 
-- [soodoku/partisan_heads_2015](https://github.com/soodoku/partisan_heads_2015) — Replication Materials for "The Partisans in our Heads" \(Ahler and Sood, 2015\)
-- [soodoku/partisan_pareto](https://github.com/soodoku/partisan_pareto) — Pareto Partisan: Are Partisans Willing to Bite Their Purse To Spite The Main Opposing Party?
-- [soodoku/partisan_identity](https://github.com/soodoku/partisan_identity)
+- [soodoku/partisan_identity](https://github.com/soodoku/partisan_identity) — The Social Construction of Partisanship
+- [soodoku/partisan_typecast](https://github.com/soodoku/partisan_typecast) — Replication materials for "Typecast: A Routine Mental Shortcut Causes Party Stereotyping" \(Political Behavior, 2023\)
+- [soodoku/partisan_heads](https://github.com/soodoku/partisan_heads) — Replication materials for "The Parties in our Heads: Misperceptions About Party Composition and Their Consequences" \(The Journal of Politics, 2018\)
 - [soodoku/partisan_principled](https://github.com/soodoku/partisan_principled) — Two survey experiments on partisan affect, fair-minded opponents, and biased allies: research note and reproducible analysis.
-- [soodoku/partisan_scandal](https://github.com/soodoku/partisan_scandal) — Partisan Scandals
+- [soodoku/partisan_pareto](https://github.com/soodoku/partisan_pareto) — Pareto Partisan: Are Partisans Willing to Bite Their Purse To Spite The Main Opposing Party?
 
 _Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
 
